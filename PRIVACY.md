@@ -114,8 +114,14 @@ Of what other members share, the app keeps only the org's prices, without names,
     kind of ship, the game's number for it, your place and your server. Every member who shares their
     own place sees them, with your in-game handle, unless the ship is known to be the org's. CIC keeps
     them in memory only, for 2 hours. You can't take one back before that.
+  - **Danger marks** you place in Star Map, only when you press its button, and only while **Members on
+    the map** is on and you share your place: the kind of danger, the place you mark and your server.
+    Every member who shares their own place sees them, with your in-game handle. Who presses "Still
+    there" on a mark is named on it too, until somebody else does. CIC keeps a mark in memory only,
+    until 2 hours after somebody last said it's there. You can remove your own in Star Map before that,
+    while **Members on the map** is on.
 - **When you untick one of these,** or choose **Share nothing**, CIC deletes what it has of yours from
-  it, except danger alerts. If CIC can't be reached just then, the app keeps asking until it has. If
+  it, except danger alerts and danger marks. If CIC can't be reached just then, the app keeps asking until it has. If
   your account is linked to Discord, CIC also asks MILICORP's Discord bot about once a day whether
   you're still in the server. If you have left, it deletes all of this.
 - **Distress call, only when you press the button:** your place and your server, also if you share
@@ -200,7 +206,8 @@ as well.
 
 What you share, with a fleet or on any day, is shared because you chose to share it (your consent).
 You can stop at any time by unticking it or choosing **Share nothing**. Danger alerts you already sent
-run out within 2 hours, and a distress call is ended on its own card. Everything else is used only to
+run out within 2 hours, danger marks 2 hours after somebody last said they're there, and a distress call
+is ended on its own card. Everything else is used only to
 run the app and MILICORP's fleet tools for members (our legitimate interests).
 
 ## How long data is kept
@@ -218,7 +225,8 @@ run the app and MILICORP's fleet tools for members (our legitimate interests).
   minute, your last other readings at most until everybody has left the event's fleet and Live board.
 - **What you share on any day, on CIC:** ships until 10 days after you last used them, and prices until
   7 days after the trade, both on CIC's disk. In memory only: your place while you share it, danger
-  alerts for 2 hours, and a distress call until it has ended.
+  alerts for 2 hours, danger marks until 2 hours after somebody last said they're there, and a distress
+  call until it has ended.
 - **Your CIC account:** until it is deleted, and what belongs to an event until 7 days after that ends.
 - **Backups:** a backup of CIC can hold your account and events for longer. CIC's own backups leave out
   the ships and prices you share; a copy of the whole server has them until that copy is deleted.
@@ -240,8 +248,9 @@ is described here.
 
 If you're in the UK or EU, you can ask for a copy of your data, its correction or its deletion, or
 object to how it is used. Almost everything the app keeps is already on your own PC, under your
-control. What you share on any day goes when you untick it, danger alerts within 2 hours. For your CIC
-account, ask Command staff in the MILICORP Discord server. You can also
+control. What you share on any day goes when you untick it, danger alerts within 2 hours. Danger marks
+you remove yourself in Star Map; otherwise they go 2 hours after somebody last said they're there. For
+your CIC account, ask Command staff in the MILICORP Discord server. You can also
 complain to your data protection authority; in the UK, that's the Information Commissioner's Office
 (ico.org.uk).
 
